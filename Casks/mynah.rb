@@ -1,6 +1,6 @@
 cask "mynah" do
-  version "0.8.6"
-  sha256 "40013cb2ac9d67eb7d5865d47ba4d7c17b72c2558edb231d56d33c770f0bf1d0"
+  version "0.8.7"
+  sha256 "8da057cb5b5524546b05c0d1f40abb2604d465121ddd717b6be1c57fb971cec5"
 
   url "https://github.com/Artem-Babich/mynah/releases/download/v#{version}/Mynah-#{version}.dmg"
   name "Mynah"
